@@ -2,7 +2,7 @@
 
 StratusDeck is a visually stunning, minimalist command center for managing one or more CapRover instances. It provides a unified, beautiful, and intuitive interface to oversee server health, manage applications, deploy from a marketplace, and handle configurations. The application is designed with a focus on clarity, efficiency, and visual excellence, transforming routine DevOps tasks into a delightful experience. The core architecture features a responsive sidebar for navigation and a spacious main content area for displaying data through elegant cards, tables, and charts.
 
-[cloudflarebutton]
+[![Deploy to Cloudflare](https://deploy.workers.cloudflare.com/button)](https://deploy.workers.cloudflare.com/?url=https://github.com/Mundia-Brian/caprover)
 
 ## Key Features
 
@@ -87,7 +87,7 @@ Wrangler will handle the entire process and provide you with the URL of your dep
 
 Alternatively, you can deploy directly from your GitHub repository with a single click.
 
-[cloudflarebutton]
+[![Deploy to Cloudflare](https://deploy.workers.cloudflare.com/button)](https://deploy.workers.cloudflare.com/?url=https://github.com/Mundia-Brian/caprover)
 
 ## Contributing
 
